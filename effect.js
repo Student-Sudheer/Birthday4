@@ -287,7 +287,7 @@ $('document').ready(function(){
 		});
 	});
 	
-	$('#story').click(function(){
+	
 
 
 
